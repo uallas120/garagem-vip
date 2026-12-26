@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c1428">
+<title>Garagem VIP</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icone-192.png">
+<style>
+body{margin:0;background:#0c1428;color:#fff;font-family:system-ui,sans-serif}
+main{max-width:420px;margin:auto;padding:20px;display:grid;gap:12px}
+h1{margin:0;font-size:22px} h1 b{color:#f5b93a}
+.card{background:#152039;border:1px solid #2b3a5c;border-radius:14px;padding:14px}
+label{display:grid;gap:4px;font-size:14px}
+input,button{font:inherit;min-height:44px;border-radius:10px;padding:0 12px;border:1px solid #4a5d85}
+button{background:#f5b93a;color:#0c1428;font-weight:700;border:0}
+button.sec{background:transparent;color:#fff;border:1px solid #4a5d85}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+  <h1>GARAGEM <b>VIP</b></h1>
+  <p id="aviso" role="alert"></p>
+
+  <form id="entrar" class="card" style="display:grid;gap:10px" hidden>
+    <label class="novo" hidden>Nome<input name="nome" autocomplete="name"></label>
+    <label class="novo" hidden>Telefone<input name="telefone" type="tel" autocomplete="tel"></label>
+    <label>E-mail<input name="email" type="email" autocomplete="email" required></label>
+    <label>Senha<input name="senha" type="password" minlength="8" autocomplete="current-password" required></label>
+    <button id="enviar">Entrar</button>
+    <button type="button" class="sec" id="trocar">Criar conta</button>
+  </form>
+
+  <section id="app" hidden>
+    <h2 id="ola"></h2>
+    <div id="conteudo" style="display:grid;gap:10px"></div>
+    <p><button class="sec" id="sair">Sair</button></p>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
