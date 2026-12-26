@@ -1,67 +1,36 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Garagem VIP (demonstração)</title><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icone-192.png">
-<style>body{margin:0;background:#0c1428;font-family:system-ui,sans-serif}</style></head><body>
-<div style="background:#f5b93a;color:#0c1428;text-align:center;padding:6px;font-size:13px">Demonstração: dados de exemplo, botões ainda não funcionam</div>
-<div style="max-width:420px;min-height:100vh;margin:auto;box-sizing:border-box;background:#0c1428;color:#ffffff;font-family:Inter,sans-serif;display:flex;flex-direction:column">
-  <div style="background:#152039;border-bottom:1px solid #2b3a5c;padding:16px;display:flex;align-items:center;gap:10px">
-    <img src="icone-192.png" alt="" style="width:36px;height:36px;border-radius:9px">
-    <div style="flex:1;font-weight:800;font-size:18px">GARAGEM <span style="color:#f5b93a">VIP</span></div>
-    <button aria-label="Notificações" style="width:44px;height:44px;border:0;background:transparent;color:#aebbd3;padding:10px">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>
-    </button>
-    <button aria-label="Meu perfil" style="width:44px;height:44px;border:0;background:transparent;color:#aebbd3;padding:10px">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="10" r="3"/><path d="M6.5 18c2-4 9-4 11 0"/></svg>
-    </button>
-  </div>
-  <div style="flex:1;padding:14px 16px;display:flex;flex-direction:column;gap:12px">
-    <div style="display:flex;flex-direction:column;gap:4px">
-      <h1 style="margin:0;font-size:24px">Olá, Carlos!</h1>
-      <div style="font-size:13px;color:#aebbd3">Honda Civic • BRA-2E19 • Jequié, BA</div>
-    </div>
-    <div style="background:#152039;border:1px solid #2b3a5c;border-radius:14px;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px">
-      <div style="display:flex;flex-direction:column;gap:4px">
-        <div style="font-weight:700;font-size:15px">Lava Jato do Centro</div>
-        <div style="font-size:13px;color:#5fdc8f;font-weight:600">● Aberto • 2 vagas livres</div>
-      </div>
-      <button style="min-height:44px;padding:0 14px;border-radius:10px;border:1px solid #4a5d85;background:transparent;color:#ffffff;font-size:13px;font-weight:600">Trocar</button>
-    </div>
-    <div style="border:1px solid #2fa8e0;border-radius:18px;background:#142a4a;box-shadow:0 0 16px rgba(47,168,224,0.45);padding:16px;display:flex;flex-direction:column;gap:12px">
-      <div style="display:flex;flex-direction:column;gap:4px">
-        <h2 style="margin:0;font-size:17px">CARTÃO FIDELIDADE <span style="font-size:12px;color:#f5b93a;border:1px solid #f5b93a;border-radius:6px;padding:2px 6px">VIP</span></h2>
-        <div style="font-size:13px;color:#b9c6dd">A cada 5 lavagens, a 6ª tem 50% de desconto!</div>
-      </div>
-      <div style="display:grid;grid-template-columns:repeat(6, minmax(0, 1fr));gap:8px;text-align:center;font-weight:800;font-size:15px">
-        <div style="aspect-ratio:1;border:2px solid #f5b93a;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#f5b93a">✓</div>
-        <div style="aspect-ratio:1;border:2px solid #f5b93a;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#f5b93a">✓</div>
-        <div style="aspect-ratio:1;border:2px solid #f5b93a;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#f5b93a">✓</div>
-        <div style="aspect-ratio:1;border:2px solid #52658c;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#aebbd3">4</div>
-        <div style="aspect-ratio:1;border:2px solid #52658c;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#aebbd3">5</div>
-        <div style="aspect-ratio:1;border-radius:50%;background:#f5b93a;color:#0c1428;box-shadow:0 0 12px #f5b93a;display:flex;align-items:center;justify-content:center">6ª</div>
-      </div>
-      <div style="display:flex;justify-content:space-between;font-size:13px"><span>Faltam 2 lavagens para o desconto!</span><span style="color:#aebbd3">3/5</span></div>
-      <div style="height:8px;border-radius:4px;background:#34486e"><div style="width:60%;height:8px;border-radius:4px;background:#f5b93a"></div></div>
-      <button style="min-height:44px;align-self:center;padding:0 18px;border-radius:10px;border:1px solid #4a5d85;background:#1b2d50;color:#ffffff;font-size:14px">Mostrar QR Code do Cartão</button>
-    </div>
-    <button style="min-height:58px;border:2px solid #f5b93a;border-radius:16px;background:#0676a8;box-shadow:0 0 16px rgba(245,185,58,0.5);color:#ffffff;font-weight:800;font-size:18px">AGENDAR LAVAGEM</button>
-    <div style="font-size:13px;color:#f5b93a;text-align:center">Buscamos seu carro (taxa à parte)</div>
-    <div style="background:#152039;border:1px solid #2b3a5c;border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:6px">
-      <div style="font-size:13px;font-weight:700;color:#aebbd3">PRÓXIMO AGENDAMENTO</div>
-      <div style="font-size:14px;font-weight:600">Terça-feira, 29/12 às 09:30 • <span style="color:#5fdc8f">Confirmado</span></div>
-      <div style="font-size:13px;color:#aebbd3">Lavagem Completa + Cera</div>
-    </div>
-    <div style="display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:10px">
-      <button style="min-height:60px;border:1px solid #2b3a5c;border-radius:14px;background:#152039;color:#ffffff;font-size:14px;font-weight:700">Serviços &amp; Preços</button>
-      <button style="min-height:60px;border:1px solid #2b3a5c;border-radius:14px;background:#152039;color:#ffffff;font-size:14px;font-weight:700">Histórico de Lavagens</button>
-      <button style="min-height:60px;border:1px solid #2b3a5c;border-radius:14px;background:#152039;color:#ffffff;font-size:14px;font-weight:700">Localização</button>
-      <button style="min-height:60px;border:1px solid #2b3a5c;border-radius:14px;background:#152039;color:#ffffff;font-size:14px;font-weight:700">Meu Veículo</button>
-    </div>
-  </div>
-  <div style="background:#152039;border-top:1px solid #2b3a5c;display:grid;grid-template-columns:repeat(4, minmax(0, 1fr));padding:8px">
-    <button style="min-height:48px;border:0;border-top:3px solid #f5b93a;background:#1b2d50;color:#f5b93a;font-size:13px;font-weight:600">Início</button>
-    <button style="min-height:48px;border:0;background:transparent;color:#aebbd3;font-size:13px">Agendar</button>
-    <button style="min-height:48px;border:0;background:transparent;color:#aebbd3;font-size:13px">Cartão</button>
-    <button style="min-height:48px;border:0;background:transparent;color:#aebbd3;font-size:13px">Perfil</button>
-  </div>
-</div>
-<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js')</script></body></html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c1428">
+<title>Garagem VIP</title>
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icone-192.png">
+<style>
+body{margin:0;background:#0c1428;color:#fff;font:15px system-ui,sans-serif}
+header,nav,main{max-width:420px;margin:auto}
+header{display:flex;gap:10px;align-items:center;padding:12px 16px;background:#152039}
+header img{width:36px;height:36px;border-radius:9px} header b{flex:1;font-size:18px} em{color:#f5b93a;font-style:normal}
+main{padding:14px 16px 96px;display:grid;gap:12px}
+h1,h2{margin:0;font-size:20px} h2{font-size:16px}
+.card{background:#152039;border:1px solid #2b3a5c;border-radius:14px;padding:14px;display:grid;gap:10px}
+.sub{color:#aebbd3;font-size:13px} .ok{color:#5fdc8f}
+button,input,select{font:inherit;min-height:44px;border-radius:10px;border:1px solid #4a5d85;padding:0 12px;box-sizing:border-box;max-width:100%}
+input,select{background:#fff;color:#0c1428;width:100%}
+input[type=checkbox]{width:22px;min-height:22px}
+button{background:#1b2d50;color:#fff} button.p{background:#f5b93a;color:#0c1428;font-weight:700;border:0}
+label{display:grid;gap:4px;font-size:14px} label.linha{display:flex;gap:8px;align-items:center;min-height:44px}
+.selos{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.selos i{aspect-ratio:1;border-radius:50%;border:2px solid #52658c;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:700}
+.selos i.f{border-color:#f5b93a;color:#f5b93a} .selos i.d{background:#f5b93a;color:#0c1428;border-color:#f5b93a}
+.fotos{display:flex;gap:8px} .fotos img{width:50%;border-radius:8px}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#152039;padding:8px;gap:4px}
+nav button{flex:1;border:0;background:none} nav button[aria-current]{color:#f5b93a;background:#1b2d50}
+</style>
+</head>
+<body>
+<header><img src="icone-192.png" alt=""><b>GARAGEM <em>VIP</em></b><button id="modo"></button></header>
+<main id="tela"></main>
+<nav id="menu"></nav>
+<script src="demo.js"></script>
+</body>
+</html>
